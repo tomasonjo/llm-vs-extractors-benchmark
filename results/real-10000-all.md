@@ -82,7 +82,7 @@ correction: an outdated value is given next to the right one. relocation: a form
 
 ## Latency and cost
 
-Latency is wall-clock per document, measured with several requests in flight, and includes every call a model needs. API cost uses list prices in models.toml; local cost is machine time at the placeholder hourly rate with no batching.
+Latency is wall-clock per document, measured with several requests in flight, and includes every call a model needs. API cost uses list prices in models.toml; local models have no cost unless usd_per_hour is set for them there.
 
 | Run | Calls / doc | Input tokens / doc | Output tokens / doc | Median s | Mean s | p95 s | $ / 1k docs |
 |---|---|---|---|---|---|---|---|
@@ -96,9 +96,9 @@ Latency is wall-clock per document, measured with several requests in flight, an
 | decider-flash | 30.1 | 240205 | 203 | 9.96 | 11.10 | 18.70 | 2.40 |
 | liquid-d1.2 | 31.1 | 268546 | 0 | 14.77 | 15.15 | 18.74 | 5.37 |
 | scaledown | 1.0 | 8129 | 0 | 41.06 | 43.04 | 74.61 | 0.33 |
-| gliformer-0.4b | 32.1 | 0 | 0 | 16.06 | 16.04 | 16.75 | 3.57 |
-| gliner-relex-large | 32.1 | 0 | 0 | 9.38 | 9.45 | 10.02 | 2.10 |
-| gliner2.5-base | 32.1 | 0 | 0 | 4.83 | 4.86 | 5.26 | 1.08 |
+| gliformer-0.4b | 32.1 | 0 | 0 | 16.06 | 16.04 | 16.75 | – |
+| gliner-relex-large | 32.1 | 0 | 0 | 9.38 | 9.45 | 10.02 | – |
+| gliner2.5-base | 32.1 | 0 | 0 | 4.83 | 4.86 | 5.26 | – |
 
 ## Recall by field (facts the document supports)
 

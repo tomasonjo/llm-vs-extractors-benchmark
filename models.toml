@@ -219,30 +219,27 @@ price_in = 0.03
 price_out = 0.15
 
 # ---- Local GLiNER-family models (pip install -e ".[gliner]") -------------------
-# usd_per_hour prices the machine they run on; set it to your own instance cost.
+# No cost is reported for these. To get one, add usd_per_hour = <your machine's hourly price>
+# to an entry: cost is then latency times that rate.
 # Like the hosted extractors, they take no "stated only" vs "infer" instruction.
 
 ["gliner2.5-base"]
 adapter = "gliner2"
 model = "fastino/gliner2.5-base-v1"
 threshold = 0.5
-usd_per_hour = 0.80              # placeholder: roughly an on-demand single-GPU instance
 
 ["gliner2.5-base-anchored"]
 adapter = "gliner2"
 model = "fastino/gliner2.5-base-v1"
 threshold = 0.5
 record_mode = "natural"          # anchor each record on its key field
-usd_per_hour = 0.80
 
 [gliner-relex-large]
 adapter = "relex"                # entities + triples, mapped field by field
 model = "knowledgator/gliner-relex-large-v1.0"
 threshold = 0.5
-usd_per_hour = 0.80
 
 ["gliformer-0.4b"]
 adapter = "gliformer"
 model = "knowledgator/gliformer-0.4b-v1.5"
 threshold = 0.5
-usd_per_hour = 0.80

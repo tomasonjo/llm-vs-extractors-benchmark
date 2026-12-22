@@ -106,8 +106,8 @@ def main():
                                      for r in runs]), ""]
     md += ["## Latency and cost\n",
            "Latency is wall-clock per document, measured with several requests in flight, and includes every "
-           "call a model needs. API cost uses list prices in models.toml; local cost is machine time at the "
-           "placeholder hourly rate with no batching.\n", table(
+           "call a model needs. API cost uses list prices in models.toml; local models have no cost unless "
+           "usd_per_hour is set for them there.\n", table(
         ["Run", "Calls / doc", "Input tokens / doc", "Output tokens / doc", "Median s", "Mean s", "p95 s",
          "$ / 1k docs"],
         [[label(r), num(r.get("calls_per_doc"), 1), num(r.get("input_tokens_per_doc"), 0),

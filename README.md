@@ -148,8 +148,8 @@ uv pip install --python .venv/bin/python -e ".[gliner]"
 - Weights download from Hugging Face on first use (GLiFormer is the largest).
 - `torch` is pinned below 2.16 because the `gliner` package still imports `torch.jit.script`.
 - Use `--workers 1`: the model runs one document at a time.
-- Cost is latency times `usd_per_hour` in `models.toml`, a placeholder to replace with your
-  machine's price. It assumes no batching, so it overstates the cost of a tuned deployment.
+- No cost is reported for local models. Set `usd_per_hour` on an entry in `models.toml` to get one
+  (latency times that rate, with no batching, so it overstates a tuned deployment).
 - NER-only models such as `urchade/gliner_medium-v2.1` are not included: they return typed
   spans with no links between them, so they cannot fill the graph schema on their own.
 - As with the hosted extractors, every value is labelled `stated`.

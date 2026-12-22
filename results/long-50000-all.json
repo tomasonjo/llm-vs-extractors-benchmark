@@ -1866,7 +1866,6 @@
   "latency_p50_s": 74.959,
   "latency_mean_s": 75.083,
   "latency_p95_s": 78.254,
-  "usd_per_1k_docs": 16.685,
   "not_run": 0
  },
  {
@@ -2036,7 +2035,6 @@
   "latency_p50_s": 45.108,
   "latency_mean_s": 45.497,
   "latency_p95_s": 48.474,
-  "usd_per_1k_docs": 10.1104,
   "not_run": 0
  },
  {
@@ -2206,7 +2204,6 @@
   "latency_p50_s": 22.676,
   "latency_mean_s": 22.679,
   "latency_p95_s": 24.143,
-  "usd_per_1k_docs": 5.0399,
   "not_run": 0
  }
 ]

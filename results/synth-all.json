@@ -2222,7 +2222,6 @@
   "latency_p50_s": 0.499,
   "latency_mean_s": 0.504,
   "latency_p95_s": 0.705,
-  "usd_per_1k_docs": 0.1119,
   "not_run": 0
  },
  {
@@ -2381,7 +2380,6 @@
   "latency_p50_s": 0.252,
   "latency_mean_s": 0.255,
   "latency_p95_s": 0.343,
-  "usd_per_1k_docs": 0.0567,
   "not_run": 0
  },
  {
@@ -2540,7 +2538,6 @@
   "latency_p50_s": 0.146,
   "latency_mean_s": 0.147,
   "latency_p95_s": 0.187,
-  "usd_per_1k_docs": 0.0326,
   "not_run": 0
  },
  {
@@ -2699,7 +2696,6 @@
   "latency_p50_s": 0.154,
   "latency_mean_s": 0.158,
   "latency_p95_s": 0.214,
-  "usd_per_1k_docs": 0.035,
   "not_run": 0
  },
  {
