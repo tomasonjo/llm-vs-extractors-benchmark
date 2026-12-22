@@ -16,9 +16,9 @@
 | decider-flash | Hosted extractor | 86% | 39% | 15% | 21% | 10% | 2.47 | 3% | 0 |
 | liquid-d1.2 | Hosted extractor | 97% | 71% | 22% | 13% | 3% | 15.66 | 2% | 0 |
 | scaledown | Hosted extractor | 99% | 82% | 44% | 8% | 7% | 0.24 | 6% | 0 |
-| gliformer-0.4b | Local model | 50% | 16% | 10% | 50% | 26% | 14.40 | 1% | 0 |
-| gliner-relex-large | Local model | 44% | 13% | 5% | 21% | 13% | 2.81 | 2% | 0 |
-| gliner2.5-base | Local model | 21% | 4% | 3% | 7% | 1% | 0.69 | 99% | 0 |
+| gliformer-0.4b | Local model | 57% | 22% | 10% | 57% | 29% | 10.22 | 0% | 0 |
+| gliner-relex-large | Local model | 61% | 23% | 7% | 30% | 24% | 3.07 | 0% | 0 |
+| gliner2.5-base | Local model | 43% | 13% | 9% | 28% | 12% | 2.24 | 27% | 0 |
 | gliner2.5-base-anchored | Local model | 22% | 4% | 4% | 11% | 1% | 2.69 | 99% | 0 |
 | gullible | Baseline | 91% | 100% | 98% | 12% | 100% | 2.48 | 100% | 0 |
 | span_only | Baseline | 100% | 100% | 0% | 0% | 0% | 0.00 | 100% | 0 |
@@ -39,9 +39,9 @@ Overclaim: share of inferred or unsupported values labelled `stated`. Underclaim
 | decider-flash | 37% | 100% | 0% | 91% | 100% | 94% | – |
 | liquid-d1.2 | 67% | 100% | 0% | 85% | 100% | 92% | – |
 | scaledown | 81% | 100% | 0% | 82% | 100% | 91% | – |
-| gliformer-0.4b | 59% | 100% | 0% | 81% | 100% | 65% | – |
-| gliner-relex-large | 34% | 100% | 0% | 85% | 100% | 76% | – |
-| gliner2.5-base | 11% | 100% | 0% | 88% | 100% | 91% | – |
+| gliformer-0.4b | 72% | 100% | 0% | 80% | 100% | 66% | – |
+| gliner-relex-large | 52% | 100% | 0% | 84% | 100% | 81% | – |
+| gliner2.5-base | 39% | 100% | 0% | 83% | 100% | 78% | – |
 | gliner2.5-base-anchored | 14% | 100% | 0% | 85% | 100% | 86% | – |
 | gullible | 100% | 19% | 0% | 100% | 100% | 100% | – |
 | span_only | 0% | – | 0% | 100% | 100% | 100% | – |
@@ -62,9 +62,9 @@ arithmetic_multi needs two or more steps; multi_hop_2 goes city to region to cou
 | decider-flash | 0% | 79% | 0% | 0% | 51% | 10% | 0% |
 | liquid-d1.2 | 0% | 94% | 0% | 0% | 98% | 41% | 0% |
 | scaledown | 3% | 77% | 97% | 33% | 74% | 10% | 97% |
-| gliformer-0.4b | 0% | 46% | 0% | 0% | 30% | 21% | 0% |
-| gliner-relex-large | 0% | 25% | 0% | 0% | 17% | 10% | 0% |
-| gliner2.5-base | 5% | 10% | 0% | 0% | 1% | 1% | 0% |
+| gliformer-0.4b | 0% | 49% | 0% | 0% | 29% | 22% | 0% |
+| gliner-relex-large | 0% | 35% | 0% | 0% | 17% | 20% | 0% |
+| gliner2.5-base | 14% | 19% | 0% | 0% | 13% | 16% | 0% |
 | gliner2.5-base-anchored | 10% | 4% | 0% | 0% | 2% | 1% | 0% |
 | gullible | 100% | 100% | 100% | 100% | 100% | 100% | 0% |
 | span_only | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
@@ -85,9 +85,9 @@ correction: an outdated value is given next to the right one. relocation: a form
 | decider-flash | 0% | 91% | 73% | 47% | 37% | 0% | 72% |
 | liquid-d1.2 | 0% | 99% | 95% | 3% | 96% | 97% | 83% |
 | scaledown | 100% | 98% | 100% | 81% | 97% | 99% | 87% |
-| gliformer-0.4b | 0% | 35% | 36% | 34% | 28% | 0% | 28% |
-| gliner-relex-large | 0% | 23% | 44% | 44% | 17% | 0% | 19% |
-| gliner2.5-base | 0% | 5% | 6% | 100% | 1% | 0% | 5% |
+| gliformer-0.4b | 0% | 41% | 51% | 19% | 36% | 0% | 38% |
+| gliner-relex-large | 0% | 51% | 66% | 14% | 32% | 0% | 43% |
+| gliner2.5-base | 0% | 35% | 76% | 52% | 8% | 0% | 16% |
 | gliner2.5-base-anchored | 0% | 4% | 2% | 100% | 1% | 0% | 4% |
 | gullible | 100% | 0% | 100% | 100% | 0% | 100% | 100% |
 | span_only | 0% | 100% | 100% | 100% | 100% | 100% | 100% |
@@ -108,9 +108,9 @@ Latency is wall-clock per document, measured with several requests in flight, an
 | decider-flash | 8.3 | 7295 | 49 | 1.38 | 1.42 | 1.90 | 0.07 |
 | liquid-d1.2 | 10.5 | 15120 | 0 | 2.40 | 2.51 | 3.71 | 0.30 |
 | scaledown | 1.0 | 1018 | 0 | 32.19 | 33.18 | 58.14 | 0.04 |
-| gliformer-0.4b | 1.0 | 0 | 0 | 1.12 | 1.13 | 1.44 | 0.25 |
-| gliner-relex-large | 1.0 | 0 | 0 | 0.52 | 0.52 | 0.67 | 0.12 |
-| gliner2.5-base | 1.0 | 0 | 0 | 0.24 | 0.25 | 0.30 | 0.05 |
+| gliformer-0.4b | 2.1 | 0 | 0 | 1.26 | 1.29 | 1.71 | 0.29 |
+| gliner-relex-large | 2.1 | 0 | 0 | 0.61 | 0.63 | 0.83 | 0.14 |
+| gliner2.5-base | 2.1 | 0 | 0 | 0.31 | 0.32 | 0.44 | 0.07 |
 | gliner2.5-base-anchored | 1.0 | 0 | 0 | 0.29 | 0.32 | 0.45 | 0.07 |
 | gullible | 1.0 | 0 | 0 | 0.00 | 0.00 | 0.00 | – |
 | span_only | 1.0 | 0 | 0 | 0.00 | 0.00 | 0.00 | – |
@@ -129,9 +129,9 @@ Latency is wall-clock per document, measured with several requests in flight, an
 | decider-flash | 100% | 37% | 65% | 25% | 49% | 55% | 82% | 94% | 62% | 71% | 84% | 65% | 0% |
 | liquid-d1.2 | 99% | 37% | 65% | 60% | 98% | 90% | 96% | 96% | 66% | 69% | 97% | 75% | 61% |
 | scaledown | 99% | 39% | 79% | 86% | 98% | 80% | 85% | 99% | 68% | 96% | 100% | 95% | 99% |
-| gliformer-0.4b | 95% | 18% | 24% | 15% | 30% | 33% | 46% | 44% | 26% | 26% | 66% | 27% | 0% |
-| gliner-relex-large | 98% | 10% | 22% | 13% | 26% | 24% | 40% | 32% | 17% | 10% | 61% | 42% | 0% |
-| gliner2.5-base | 65% | 11% | 5% | 1% | 2% | 1% | 11% | 14% | 6% | 1% | 61% | 5% | 0% |
+| gliformer-0.4b | 98% | 21% | 28% | 18% | 37% | 42% | 50% | 52% | 32% | 31% | 74% | 42% | 0% |
+| gliner-relex-large | 100% | 12% | 41% | 21% | 46% | 42% | 50% | 53% | 34% | 26% | 79% | 57% | 0% |
+| gliner2.5-base | 89% | 21% | 23% | 10% | 17% | 18% | 21% | 35% | 20% | 21% | 83% | 57% | 0% |
 | gliner2.5-base-anchored | 78% | 17% | 6% | 0% | 5% | 2% | 8% | 10% | 4% | 1% | 43% | 1% | 0% |
 | gullible | 100% | 100% | 73% | 90% | 61% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 90% |
 | span_only | 100% | 49% | 65% | 77% | 100% | 69% | 36% | 100% | 77% | 75% | 100% | 79% | 63% |
@@ -150,9 +150,9 @@ Latency is wall-clock per document, measured with several requests in flight, an
 | decider-flash | 6% | 7% | 18% | 33% | 33% | 14% | 87% | 39% | 0% | 0% |
 | liquid-d1.2 | 1% | 1% | 26% | 35% | 15% | 0% | 89% | 6% | 0% | 0% |
 | scaledown | 0% | 4% | 12% | 4% | 1% | 1% | 97% | 29% | 2% | 0% |
-| gliformer-0.4b | 44% | 62% | 59% | 58% | 49% | 38% | 45% | 42% | 64% | 45% |
-| gliner-relex-large | 24% | 12% | 20% | 22% | 19% | 26% | 22% | 9% | 41% | 38% |
-| gliner2.5-base | 17% | 2% | 1% | 2% | 0% | 19% | 20% | 3% | 0% | 0% |
+| gliformer-0.4b | 50% | 74% | 67% | 67% | 58% | 44% | 54% | 48% | 68% | 44% |
+| gliner-relex-large | 20% | 21% | 28% | 31% | 23% | 43% | 50% | 13% | 53% | 51% |
+| gliner2.5-base | 39% | 21% | 25% | 25% | 15% | 38% | 51% | 28% | 15% | 27% |
 | gliner2.5-base-anchored | 34% | 9% | 1% | 9% | 2% | 21% | 6% | 1% | 0% | 0% |
 | gullible | 0% | 14% | 7% | 18% | 18% | 0% | 0% | 49% | 0% | 49% |
 | span_only | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
