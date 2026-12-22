@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.pytest_cache/
+.DS_Store
+
+# raw model outputs and old runs (large; metrics are in results/)
+runs/
+archive/
+
+# intermediate datasets not used in the write-up
+data/counterfactual.jsonl
+data/grow-*.jsonl
+data/hard_prose*.jsonl

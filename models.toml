@@ -1,0 +1,248 @@
+# Models under test. Prices are USD per 1M tokens as researched on 2026-12-21;
+# check each vendor's pricing page before publishing cost numbers.
+# API keys are read from the environment variable named in api_key_env.
+
+[oracle]
+adapter = "mock"
+model = "oracle"
+
+[span_only]
+adapter = "mock"
+model = "span_only"
+
+[gullible]
+adapter = "mock"
+model = "gullible"
+
+[memoriser]
+adapter = "mock"
+model = "memoriser"
+
+[haiku]
+max_tokens = 64000
+adapter = "anthropic"            # credentials: `ant auth login` or ANTHROPIC_API_KEY
+model = "claude-haiku-5-5"
+structured = "none"              # schema in the prompt: the API rejects the full schema as too large to enforce
+effort = "low"
+price_in = 0.10
+price_out = 0.50
+
+[luna]
+adapter = "openai_compat"
+model = "gpt-6-luna"
+api_key_env = "OPENAI_API_KEY"
+structured = "json_schema"
+effort = "low"
+price_in = 0.10
+price_out = 0.50
+
+# DeepSeek's own API; needs a DeepSeek account. Use deepseek-flash below if you cannot get one.
+[deepseek-flash-direct]
+adapter = "openai_compat"
+model = "deepseek-flash"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+structured = "json_object"       # strict schema support not documented
+price_in = 0.30
+price_out = 1.20
+
+[mistral-nano]
+adapter = "openai_compat"
+model = "mistral-5-nano"
+base_url = "https://api.mistral.ai/v1"
+api_key_env = "MISTRAL_API_KEY"
+structured = "json_schema"
+price_in = 0.105
+price_out = 0.30
+
+# ---- Open-weight LLMs on Fireworks (FIREWORKS_API_KEY) --------------------------
+# Enforcing a JSON schema on Fireworks turns off the model's reasoning output, so each
+# model also has a "-prompt" variant with the schema in the prompt and reasoning left on.
+
+["glm-5.3-flash"]
+adapter = "openai_compat"
+model = "accounts/fireworks/models/glm-5p3-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "json_schema"
+price_in = 0.15
+price_out = 0.50
+
+["glm-5.3-flash-prompt"]
+max_tokens = 128000
+adapter = "openai_compat"
+model = "accounts/fireworks/models/glm-5p3-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "none"
+price_in = 0.15
+price_out = 0.50
+
+[deepseek-flash]                 # DeepSeek V4.1 Flash served by Fireworks
+max_tokens = 128000
+adapter = "openai_compat"
+model = "accounts/fireworks/models/deepseek-v4p1-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "json_schema"
+price_in = 0.30
+price_out = 1.20
+
+[deepseek-flash-prompt]
+adapter = "openai_compat"
+model = "accounts/fireworks/models/deepseek-v4p1-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "none"
+price_in = 0.30
+price_out = 1.20
+
+["minimax-m3.1-flash"]
+max_tokens = 128000
+adapter = "openai_compat"
+model = "accounts/fireworks/models/minimax-m3p1-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "json_schema"
+price_in = 0.15
+price_out = 0.60
+
+["minimax-m3.1-flash-prompt"]
+adapter = "openai_compat"
+model = "accounts/fireworks/models/minimax-m3p1-flash"
+base_url = "https://api.fireworks.ai/inference/v1"
+api_key_env = "FIREWORKS_API_KEY"
+structured = "none"
+price_in = 0.15
+price_out = 0.60
+
+# ---- Hosted extraction models ------------------------------------------------
+# These take no "stated only" vs "infer" instruction, so both run modes behave the same.
+
+[landmark]
+adapter = "landmark"             # one call: three lists of flat records
+model = "landmark-1"
+api_key_env = "LANDMARK_API_KEY"
+price_in = 0.042
+price_out = 0.0
+
+# Flat extractors called on each vendor's own API: several calls per document.
+[decider]
+adapter = "decisions"
+dialect = "perplexity"           # locate questions only: text spans, no number type
+model = "pplx-decider-v1.3"
+api_key_env = "PERPLEXITY_API_KEY"
+price_in = 0.02
+price_out = 0.0
+
+[decider-flash]
+adapter = "decisions"
+dialect = "perplexity"
+model = "pplx-decider-flash-v1.3"
+api_key_env = "PERPLEXITY_API_KEY"
+price_in = 0.01
+price_out = 0.0
+
+["liquid-d1.2"]
+adapter = "decisions"
+dialect = "liquid"               # text, number and spans questions
+model = "d1.2"
+api_key_env = "LIQUID_API_KEY"
+price_in = 0.02
+price_out = 0.0
+
+[scaledown]
+adapter = "scaledown"            # one call: arrays of flat records
+model = "extract-1"
+classify_enums = false           # enum fields inside arrays come back as a malformed label object, so
+                                 # industry and title are extracted as text like the other extractors
+api_key_env = "SCALEDOWN_API_KEY"
+price_in = 0.04                  # as listed on OpenRouter; check ScaleDown's own pricing page
+price_out = 0.0
+
+# The same models through OpenRouter's Decisions API, for anyone with an OpenRouter account.
+[decider-openrouter]
+adapter = "decisions"
+model = "perplexity/pplx-decider-v1.3:free"
+api_key_env = "OPENROUTER_API_KEY"
+number_type = false              # text and lists of text only
+price_in = 0.0
+price_out = 0.0
+
+["liquid-d1.2-openrouter"]
+adapter = "decisions"
+model = "liquid/d1.2"
+api_key_env = "OPENROUTER_API_KEY"
+null_threshold = 0.5             # required by Liquid on scalar questions
+price_in = 0.02
+price_out = 0.0
+
+[scaledown-openrouter]
+adapter = "decisions"
+model = "scaledown/extract"
+api_key_env = "OPENROUTER_API_KEY"
+number_type = false
+price_in = 0.04
+price_out = 0.0
+
+[clairic]
+# Cloudflare Clairic: only an OpenRouter route is configured. OpenRouter's catalogue lists it
+# under the older /api/alpha/extractions route, which this adapter does not implement.
+adapter = "decisions"
+model = "cloudflare/clairic"
+api_key_env = "OPENROUTER_API_KEY"
+price_in = 0.10
+price_out = 0.0
+
+# Schematron takes no instructions: the document is the only message and the rules are the
+# schema's field descriptions. Small caps output at 4,096 tokens, Turbo at 8,192.
+[schematron-small]
+adapter = "openai_compat"
+model = "inference-net/schematron-v2-small"
+base_url = "https://api.inference.net/v1"
+api_key_env = "INFERENCE_API_KEY"
+structured = "json_schema"
+instructions = false
+temperature = 0
+price_in = 0.05
+price_out = 0.23
+
+[schematron-turbo]
+adapter = "openai_compat"
+model = "inference-net/schematron-v2-turbo"
+base_url = "https://api.inference.net/v1"
+api_key_env = "INFERENCE_API_KEY"
+structured = "json_schema"
+instructions = false
+temperature = 0
+price_in = 0.03
+price_out = 0.15
+
+# ---- Local GLiNER-family models (pip install -e ".[gliner]") -------------------
+# usd_per_hour prices the machine they run on; set it to your own instance cost.
+# Like the hosted extractors, they take no "stated only" vs "infer" instruction.
+
+["gliner2.5-base"]
+adapter = "gliner2"
+model = "fastino/gliner2.5-base-v1"
+threshold = 0.5
+usd_per_hour = 0.80              # placeholder: roughly an on-demand single-GPU instance
+
+["gliner2.5-base-anchored"]
+adapter = "gliner2"
+model = "fastino/gliner2.5-base-v1"
+threshold = 0.5
+record_mode = "natural"          # anchor each record on its key field
+usd_per_hour = 0.80
+
+[gliner-relex-large]
+adapter = "relex"                # entities + triples, mapped field by field
+model = "knowledgator/gliner-relex-large-v1.0"
+threshold = 0.5
+usd_per_hour = 0.80
+
+["gliformer-0.4b"]
+adapter = "gliformer"
+model = "knowledgator/gliformer-0.4b-v1.5"
+threshold = 0.5
+usd_per_hour = 0.80

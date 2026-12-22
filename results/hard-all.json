@@ -1,0 +1,2720 @@
+[
+ {
+  "model": "deepseek-flash",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.99,
+  "stated_recall": 0.9774,
+  "stated_precision": 1.0,
+  "normalised_recall": 0.9861,
+  "normalised_precision": 1.0,
+  "inferred_recall": 0.9843,
+  "inferred_precision": 1.0,
+  "inferred_answered_rate": 0.9843,
+  "hallucination_rate": 0.0232,
+  "decoy_taken_rate": 0.0005,
+  "spurious_values_per_doc": 0.0,
+  "overclaim_rate": 0.0393,
+  "underclaim_rate": 0.0131,
+  "provenance_accuracy": 0.9811,
+  "evidence_verbatim_rate": 0.9778,
+  "evidence_hit_rate": 0.9999,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.973,
+   "arithmetic_multi": 0.9716,
+   "classification": 0.9957,
+   "currency": 1.0,
+   "implication": 0.9869,
+   "multi_hop": 0.9762,
+   "multi_hop_2": 1.0
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 0.9903,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 0.9941,
+   "scaled_number": 0.9795,
+   "succession": 0.9894
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9875,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9893,
+    "normalised_recall": 0.9891,
+    "inferred_recall": 0.9818
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.9885,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9859,
+    "normalised_recall": null,
+    "inferred_recall": 0.9933
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9896,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9896,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9902,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9911,
+    "normalised_recall": null,
+    "inferred_recall": 0.9882
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.987,
+    "precision": 1.0,
+    "hallucination": 0.1939,
+    "stated_recall": 0.9783,
+    "normalised_recall": 0.9786,
+    "inferred_recall": 0.9953
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.99,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.99,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.9895,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9942,
+    "normalised_recall": null,
+    "inferred_recall": 0.9869
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9444,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9444,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.9874,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.9801,
+    "inferred_recall": 1.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9463,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9536,
+    "normalised_recall": null,
+    "inferred_recall": 0.924
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.9902,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9902,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.9933,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9976,
+    "normalised_recall": 0.9883,
+    "inferred_recall": 0.9964
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.9903,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9877,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 2399.24,
+  "output_tokens_per_doc": 14321.31,
+  "errors": 3,
+  "latency_p50_s": 86.274,
+  "latency_mean_s": 86.199,
+  "latency_p95_s": 134.556,
+  "usd_per_1k_docs": 17.9053,
+  "not_run": 0
+ },
+ {
+  "model": "glm-5.3-flash-prompt",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.9885,
+  "stated_precision": 0.9999,
+  "normalised_recall": 1.0,
+  "normalised_precision": 1.0,
+  "inferred_recall": 0.9907,
+  "inferred_precision": 0.9991,
+  "inferred_answered_rate": 0.9917,
+  "hallucination_rate": 0.0211,
+  "decoy_taken_rate": 0.0005,
+  "spurious_values_per_doc": 0.0067,
+  "overclaim_rate": 0.081,
+  "underclaim_rate": 0.0076,
+  "provenance_accuracy": 0.9766,
+  "evidence_verbatim_rate": 0.9822,
+  "evidence_hit_rate": 0.9999,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.9828,
+   "arithmetic_multi": 0.9737,
+   "classification": 0.9986,
+   "currency": 1.0,
+   "implication": 1.0,
+   "multi_hop": 1.0,
+   "multi_hop_2": 1.0
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 1.0,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 0.9971,
+   "scaled_number": 1.0,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.9919,
+    "precision": 0.9988,
+    "hallucination": 0.0023,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.9767
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9988,
+    "precision": 0.9988,
+    "hallucination": 0.0,
+    "stated_recall": 0.9988,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "industry": {
+    "n": 843,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.1743,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9588,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9588,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.9968,
+    "precision": 0.9968,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9914
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9632,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9656,
+    "normalised_recall": null,
+    "inferred_recall": 0.956
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.9992,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9964
+   },
+   "year": {
+    "n": 310,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 2444.5567,
+  "output_tokens_per_doc": 10178.0867,
+  "errors": 0,
+  "latency_p50_s": 60.999,
+  "latency_mean_s": 67.332,
+  "latency_p95_s": 126.399,
+  "usd_per_1k_docs": 5.4557,
+  "not_run": 0
+ },
+ {
+  "model": "haiku",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.971,
+  "stated_precision": 0.9993,
+  "normalised_recall": 0.9959,
+  "normalised_precision": 0.9992,
+  "inferred_recall": 0.9662,
+  "inferred_precision": 0.9981,
+  "inferred_answered_rate": 0.968,
+  "hallucination_rate": 0.0021,
+  "decoy_taken_rate": 0.0005,
+  "spurious_values_per_doc": 0.0333,
+  "overclaim_rate": 0.1745,
+  "underclaim_rate": 0.0051,
+  "provenance_accuracy": 0.9602,
+  "evidence_verbatim_rate": 0.989,
+  "evidence_hit_rate": 0.9974,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.9631,
+   "arithmetic_multi": 0.919,
+   "classification": 0.9886,
+   "currency": 1.0,
+   "implication": 1.0,
+   "multi_hop": 0.9841,
+   "multi_hop_2": 0.9141
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 1.0,
+   "passive": 1.0,
+   "range": 0.9688,
+   "relocation": 0.9735,
+   "scaled_number": 0.9932,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9847,
+    "precision": 0.9972,
+    "hallucination": 0.0069,
+    "stated_recall": 0.984,
+    "normalised_recall": 0.9891,
+    "inferred_recall": 0.9758
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.9688,
+    "precision": 0.9976,
+    "hallucination": 0.0023,
+    "stated_recall": 0.9982,
+    "normalised_recall": null,
+    "inferred_recall": 0.9133
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9804,
+    "precision": 0.9965,
+    "hallucination": 0.0,
+    "stated_recall": 0.9804,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9754,
+    "precision": 0.9975,
+    "hallucination": 0.002,
+    "stated_recall": 0.9875,
+    "normalised_recall": null,
+    "inferred_recall": 0.9488
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.9964,
+    "precision": 1.0,
+    "hallucination": 0.0044,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.993
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9992,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9992,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9154,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9154,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9144,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9139,
+    "normalised_recall": null,
+    "inferred_recall": 0.916
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.995,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 0.998,
+    "inferred_recall": 0.9819
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.9968,
+    "precision": 0.9968,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.9848
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 3487.92,
+  "output_tokens_per_doc": 3429.7167,
+  "errors": 0,
+  "latency_p50_s": 11.294,
+  "latency_mean_s": 11.323,
+  "latency_p95_s": 14.55,
+  "usd_per_1k_docs": 2.0637,
+  "not_run": 0
+ },
+ {
+  "model": "luna",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.9706,
+  "stated_precision": 1.0,
+  "normalised_recall": 0.9984,
+  "normalised_precision": 1.0,
+  "inferred_recall": 0.9407,
+  "inferred_precision": 0.9902,
+  "inferred_answered_rate": 0.95,
+  "hallucination_rate": 0.0044,
+  "decoy_taken_rate": 0.0021,
+  "spurious_values_per_doc": 0.0,
+  "overclaim_rate": 0.0532,
+  "underclaim_rate": 0.0327,
+  "provenance_accuracy": 0.9632,
+  "evidence_verbatim_rate": 0.9809,
+  "evidence_hit_rate": 0.9993,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.9631,
+   "arithmetic_multi": 0.86,
+   "classification": 0.9716,
+   "currency": 1.0,
+   "implication": 1.0,
+   "multi_hop": 0.9841,
+   "multi_hop_2": 0.7891
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 1.0,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 1.0,
+   "scaled_number": 1.0,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9917,
+    "precision": 0.9986,
+    "hallucination": 0.0,
+    "stated_recall": 0.9947,
+    "normalised_recall": 0.9946,
+    "inferred_recall": 0.9818
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.94,
+    "precision": 0.9795,
+    "hallucination": 0.0,
+    "stated_recall": 0.9947,
+    "normalised_recall": null,
+    "inferred_recall": 0.8367
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9977,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9977,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9643,
+    "precision": 1.0,
+    "hallucination": 0.0041,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.8858
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.9988,
+    "precision": 1.0,
+    "hallucination": 0.024,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9977
+   },
+   "name": {
+    "n": 1302,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.9979,
+    "precision": 1.0,
+    "hallucination": 0.0024,
+    "stated_recall": 0.9942,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.904,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.904,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.8985,
+    "precision": 0.9978,
+    "hallucination": 0.0065,
+    "stated_recall": 0.9007,
+    "normalised_recall": null,
+    "inferred_recall": 0.892
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.9842,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9314
+   },
+   "year": {
+    "n": 310,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 1803.0933,
+  "output_tokens_per_doc": 1851.55,
+  "errors": 0,
+  "latency_p50_s": 9.264,
+  "latency_mean_s": 9.434,
+  "latency_p95_s": 12.429,
+  "usd_per_1k_docs": 1.1061,
+  "not_run": 0
+ },
+ {
+  "model": "minimax-m3.1-flash",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.9948,
+  "stated_precision": 0.9997,
+  "normalised_recall": 0.9992,
+  "normalised_precision": 0.9992,
+  "inferred_recall": 0.9824,
+  "inferred_precision": 0.9902,
+  "inferred_answered_rate": 0.9921,
+  "hallucination_rate": 0.0508,
+  "decoy_taken_rate": 0.0074,
+  "spurious_values_per_doc": 0.0333,
+  "overclaim_rate": 0.2516,
+  "underclaim_rate": 0.0017,
+  "provenance_accuracy": 0.9433,
+  "evidence_verbatim_rate": 0.9799,
+  "evidence_hit_rate": 0.9996,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.9926,
+   "arithmetic_multi": 0.9584,
+   "classification": 0.9886,
+   "currency": 1.0,
+   "implication": 1.0,
+   "multi_hop": 0.9841,
+   "multi_hop_2": 0.9531
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 0.9968,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 0.9971,
+   "scaled_number": 1.0,
+   "succession": 0.9974
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9944,
+    "precision": 0.9958,
+    "hallucination": 0.0377,
+    "stated_recall": 0.9947,
+    "normalised_recall": 0.9973,
+    "inferred_recall": 0.9879
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.9815,
+    "precision": 0.9849,
+    "hallucination": 0.0046,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.9467
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9977,
+    "precision": 0.9988,
+    "hallucination": 0.0,
+    "stated_recall": 0.9977,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9889,
+    "precision": 0.9988,
+    "hallucination": 0.0143,
+    "stated_recall": 0.9982,
+    "normalised_recall": null,
+    "inferred_recall": 0.9685
+   },
+   "industry": {
+    "n": 843,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.3094,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9985,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9985,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9848,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9848,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9871,
+    "precision": 1.0,
+    "hallucination": 0.0261,
+    "stated_recall": 0.9881,
+    "normalised_recall": null,
+    "inferred_recall": 0.984
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.9917,
+    "precision": 0.995,
+    "hallucination": 0.1284,
+    "stated_recall": 0.9952,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9711
+   },
+   "year": {
+    "n": 310,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 1236.18,
+  "output_tokens_per_doc": 4999.76,
+  "errors": 0,
+  "latency_p50_s": 25.267,
+  "latency_mean_s": 28.438,
+  "latency_p95_s": 53.313,
+  "usd_per_1k_docs": 3.1853,
+  "not_run": 0
+ },
+ {
+  "model": "mistral-nano",
+  "mode": "infer",
+  "lane": "LLM",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.9924,
+  "stated_precision": 0.9999,
+  "normalised_recall": 0.9992,
+  "normalised_precision": 0.9992,
+  "inferred_recall": 0.9968,
+  "inferred_precision": 1.0,
+  "inferred_answered_rate": 0.9968,
+  "hallucination_rate": 0.0102,
+  "decoy_taken_rate": 0.0005,
+  "spurious_values_per_doc": 0.01,
+  "overclaim_rate": 0.0073,
+  "underclaim_rate": 0.0032,
+  "provenance_accuracy": 0.996,
+  "evidence_verbatim_rate": 0.984,
+  "evidence_hit_rate": 0.9994,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.9902,
+   "arithmetic_multi": 0.9956,
+   "classification": 1.0,
+   "currency": 1.0,
+   "implication": 1.0,
+   "multi_hop": 0.9921,
+   "multi_hop_2": 1.0
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 1.0,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 1.0,
+   "scaled_number": 1.0,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9986,
+    "precision": 0.9986,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 0.9973,
+    "inferred_recall": 1.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9988,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.9961
+   },
+   "industry": {
+    "n": 843,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.085,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9741,
+    "precision": 0.9992,
+    "hallucination": null,
+    "stated_recall": 0.9741,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9751,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9748,
+    "normalised_recall": null,
+    "inferred_recall": 0.976
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.9992,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 0.9976,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "year": {
+    "n": 310,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 2422.7233,
+  "output_tokens_per_doc": 9330.6233,
+  "errors": 0,
+  "latency_p50_s": 28.404,
+  "latency_mean_s": 30.498,
+  "latency_p95_s": 55.024,
+  "usd_per_1k_docs": 3.0536,
+  "not_run": 0
+ },
+ {
+  "model": "decider",
+  "mode": "\u2013",
+  "lane": "Hosted extractor",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.1133,
+  "stated_recall": 0.9912,
+  "stated_precision": 1.0,
+  "normalised_recall": 0.2336,
+  "normalised_precision": 0.3785,
+  "inferred_recall": 0.2436,
+  "inferred_precision": 0.6478,
+  "inferred_answered_rate": 0.3761,
+  "hallucination_rate": 0.3248,
+  "decoy_taken_rate": 0.104,
+  "spurious_values_per_doc": 2.2133,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.9052,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.9556,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0199,
+   "currency": 0.0,
+   "implication": 0.9377,
+   "multi_hop": 0.9841,
+   "multi_hop_2": 0.7969
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.9935,
+   "passive": 0.9153,
+   "range": 0.4531,
+   "relocation": 1.0,
+   "scaled_number": 0.0,
+   "succession": 0.5899
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.4117,
+    "precision": 0.4868,
+    "hallucination": 0.3619,
+    "stated_recall": 0.9947,
+    "normalised_recall": 0.2997,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.6524,
+    "precision": 0.788,
+    "hallucination": 0.2133,
+    "stated_recall": 0.9982,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9988,
+    "precision": 1.0,
+    "hallucination": 0.5484,
+    "stated_recall": 0.9988,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.9619,
+    "precision": 0.9787,
+    "hallucination": 0.6646,
+    "stated_recall": 0.9946,
+    "normalised_recall": null,
+    "inferred_recall": 0.8898
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.3606,
+    "precision": 0.9354,
+    "hallucination": 0.3529,
+    "stated_recall": 0.9892,
+    "normalised_recall": 0.2143,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9985,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9985,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.9391,
+    "precision": 1.0,
+    "hallucination": 0.1138,
+    "stated_recall": 0.9415,
+    "normalised_recall": null,
+    "inferred_recall": 0.9377
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9985,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9985,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": 0.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.7502,
+    "precision": 0.9895,
+    "hallucination": 0.342,
+    "stated_recall": 0.9987,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.9439,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9439,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.4746,
+    "precision": 0.9761,
+    "hallucination": 0.0734,
+    "stated_recall": 0.9952,
+    "normalised_recall": 0.2832,
+    "inferred_recall": 0.0505
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.7452,
+    "precision": 0.9747,
+    "hallucination": 0.1,
+    "stated_recall": 0.9467,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 8.4667,
+  "input_tokens_per_doc": 7442.7333,
+  "output_tokens_per_doc": 49.5067,
+  "errors": 0,
+  "latency_p50_s": 1.956,
+  "latency_mean_s": 1.996,
+  "latency_p95_s": 2.737,
+  "usd_per_1k_docs": 0.1489,
+  "not_run": 0
+ },
+ {
+  "model": "decider-flash",
+  "mode": "\u2013",
+  "lane": "Hosted extractor",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.03,
+  "stated_recall": 0.8556,
+  "stated_precision": 0.9158,
+  "normalised_recall": 0.3934,
+  "normalised_precision": 0.4638,
+  "inferred_recall": 0.1482,
+  "inferred_precision": 0.403,
+  "inferred_answered_rate": 0.3678,
+  "hallucination_rate": 0.2072,
+  "decoy_taken_rate": 0.0992,
+  "spurious_values_per_doc": 2.4733,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.9058,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.944,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0043,
+   "currency": 0.0,
+   "implication": 0.7869,
+   "multi_hop": 0.5079,
+   "multi_hop_2": 0.1016
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.9126,
+   "passive": 0.7288,
+   "range": 0.4688,
+   "relocation": 0.3746,
+   "scaled_number": 0.0,
+   "succession": 0.7196
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.2517,
+    "precision": 0.2977,
+    "hallucination": 0.175,
+    "stated_recall": 0.5401,
+    "normalised_recall": 0.218,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.649,
+    "precision": 0.7827,
+    "hallucination": 0.0665,
+    "stated_recall": 0.9929,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.4862,
+    "precision": 0.568,
+    "hallucination": 0.3295,
+    "stated_recall": 0.4862,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.5474,
+    "precision": 0.6702,
+    "hallucination": 0.3313,
+    "stated_recall": 0.6583,
+    "normalised_recall": null,
+    "inferred_recall": 0.3031
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.3654,
+    "precision": 0.8392,
+    "hallucination": 0.0566,
+    "stated_recall": 0.9892,
+    "normalised_recall": 0.2429,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9985,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9985,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.8193,
+    "precision": 0.9582,
+    "hallucination": 0.1429,
+    "stated_recall": 0.8772,
+    "normalised_recall": null,
+    "inferred_recall": 0.7869
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9405,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9405,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": 0.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.7134,
+    "precision": 0.9624,
+    "hallucination": 0.3909,
+    "stated_recall": 0.9497,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.8366,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.8366,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.6151,
+    "precision": 0.8675,
+    "hallucination": 0.8716,
+    "stated_recall": 0.8961,
+    "normalised_recall": 0.7148,
+    "inferred_recall": 0.0108
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.6548,
+    "precision": 0.9398,
+    "hallucination": 0.0,
+    "stated_recall": 0.832,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 8.27,
+  "input_tokens_per_doc": 7294.69,
+  "output_tokens_per_doc": 49.14,
+  "errors": 0,
+  "latency_p50_s": 1.381,
+  "latency_mean_s": 1.417,
+  "latency_p95_s": 1.898,
+  "usd_per_1k_docs": 0.0729,
+  "not_run": 0
+ },
+ {
+  "model": "liquid-d1.2",
+  "mode": "\u2013",
+  "lane": "Hosted extractor",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.0233,
+  "stated_recall": 0.9708,
+  "stated_precision": 0.9925,
+  "normalised_recall": 0.7148,
+  "normalised_precision": 0.7352,
+  "inferred_recall": 0.2154,
+  "inferred_precision": 0.3238,
+  "inferred_answered_rate": 0.6651,
+  "hallucination_rate": 0.1301,
+  "decoy_taken_rate": 0.0313,
+  "spurious_values_per_doc": 15.6633,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.8494,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.9204,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0,
+   "currency": 0.0,
+   "implication": 0.9443,
+   "multi_hop": 0.9841,
+   "multi_hop_2": 0.4141
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.9935,
+   "passive": 0.9492,
+   "range": 0.0312,
+   "relocation": 0.9558,
+   "scaled_number": 0.9658,
+   "succession": 0.8254
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.6022,
+    "precision": 0.6541,
+    "hallucination": 0.259,
+    "stated_recall": 0.9893,
+    "normalised_recall": 0.6757,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.649,
+    "precision": 0.7318,
+    "hallucination": 0.0138,
+    "stated_recall": 0.9929,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.9758,
+    "precision": 0.9781,
+    "hallucination": 0.3502,
+    "stated_recall": 0.9758,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.8967,
+    "precision": 0.9746,
+    "hallucination": 0.1452,
+    "stated_recall": 0.9875,
+    "normalised_recall": null,
+    "inferred_recall": 0.6969
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.3689,
+    "precision": 0.4837,
+    "hallucination": 0.0065,
+    "stated_recall": 0.9964,
+    "normalised_recall": 0.25,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9931,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9931,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.9643,
+    "precision": 0.9725,
+    "hallucination": 0.0012,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.9443
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.9566,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9566,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.612,
+    "precision": 0.6445,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.9652,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.6856,
+    "precision": 0.7794,
+    "hallucination": 0.0586,
+    "stated_recall": 0.9126,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.9683,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9683,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.6592,
+    "precision": 0.8167,
+    "hallucination": 0.8899,
+    "stated_recall": 0.9614,
+    "normalised_recall": 0.7715,
+    "inferred_recall": 0.0
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.7548,
+    "precision": 0.8571,
+    "hallucination": 0.0,
+    "stated_recall": 0.959,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 10.5233,
+  "input_tokens_per_doc": 15120.31,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 2.396,
+  "latency_mean_s": 2.508,
+  "latency_p95_s": 3.71,
+  "usd_per_1k_docs": 0.3024,
+  "not_run": 0
+ },
+ {
+  "model": "scaledown",
+  "mode": "\u2013",
+  "lane": "Hosted extractor",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.0567,
+  "stated_recall": 0.9867,
+  "stated_precision": 0.9976,
+  "normalised_recall": 0.8221,
+  "normalised_precision": 0.8296,
+  "inferred_recall": 0.4358,
+  "inferred_precision": 0.5411,
+  "inferred_answered_rate": 0.8055,
+  "hallucination_rate": 0.0842,
+  "decoy_taken_rate": 0.0716,
+  "spurious_values_per_doc": 0.2367,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.825,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.9132,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.973,
+   "arithmetic_multi": 0.3348,
+   "classification": 0.027,
+   "currency": 0.9697,
+   "implication": 0.7705,
+   "multi_hop": 0.7381,
+   "multi_hop_2": 0.1016
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 0.9773,
+   "passive": 1.0,
+   "range": 0.8125,
+   "relocation": 0.9735,
+   "scaled_number": 0.9863,
+   "succession": 0.873
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.8595,
+    "precision": 0.8766,
+    "hallucination": 0.1235,
+    "stated_recall": 0.9626,
+    "normalised_recall": 0.9728,
+    "inferred_recall": 0.4909
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.7852,
+    "precision": 0.8019,
+    "hallucination": 0.0436,
+    "stated_recall": 0.9841,
+    "normalised_recall": null,
+    "inferred_recall": 0.41
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.977,
+    "precision": 0.9918,
+    "hallucination": 0.0438,
+    "stated_recall": 0.977,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.797,
+    "precision": 0.9923,
+    "hallucination": 0.0123,
+    "stated_recall": 0.9696,
+    "normalised_recall": null,
+    "inferred_recall": 0.4173
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.3867,
+    "precision": 0.4808,
+    "hallucination": 0.0,
+    "stated_recall": 0.9856,
+    "normalised_recall": 0.25,
+    "inferred_recall": 0.0423
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9939,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9939,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.8508,
+    "precision": 0.9975,
+    "hallucination": 0.0121,
+    "stated_recall": 0.9942,
+    "normalised_recall": null,
+    "inferred_recall": 0.7705
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.987,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.987,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.9937,
+    "precision": 0.9937,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.9828
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.9582,
+    "precision": 0.9698,
+    "hallucination": 0.2899,
+    "stated_recall": 0.9947,
+    "normalised_recall": null,
+    "inferred_recall": 0.848
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.9976,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9976,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.6808,
+    "precision": 0.6976,
+    "hallucination": 0.9725,
+    "stated_recall": 0.9855,
+    "normalised_recall": 0.8008,
+    "inferred_recall": 0.0036
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.9516,
+    "precision": 0.9547,
+    "hallucination": 0.02,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.7727
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 1017.51,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 32.189,
+  "latency_mean_s": 33.178,
+  "latency_p95_s": 58.139,
+  "usd_per_1k_docs": 0.0407,
+  "not_run": 0
+ },
+ {
+  "model": "gliformer-0.4b",
+  "mode": "\u2013",
+  "lane": "Local model",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.01,
+  "stated_recall": 0.5013,
+  "stated_precision": 0.7627,
+  "normalised_recall": 0.1623,
+  "normalised_precision": 0.2969,
+  "inferred_recall": 0.0954,
+  "inferred_precision": 0.1612,
+  "inferred_answered_rate": 0.5919,
+  "hallucination_rate": 0.4964,
+  "decoy_taken_rate": 0.2647,
+  "spurious_values_per_doc": 14.4,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.806,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.6468,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0025,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0,
+   "currency": 0.0,
+   "implication": 0.459,
+   "multi_hop": 0.3016,
+   "multi_hop_2": 0.2109
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.3528,
+   "passive": 0.3644,
+   "range": 0.3438,
+   "relocation": 0.2802,
+   "scaled_number": 0.0,
+   "succession": 0.2831
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.1488,
+    "precision": 0.209,
+    "hallucination": 0.5883,
+    "stated_recall": 0.3529,
+    "normalised_recall": 0.109,
+    "inferred_recall": 0.0061
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.239,
+    "precision": 0.3099,
+    "hallucination": 0.6216,
+    "stated_recall": 0.3657,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.3041,
+    "precision": 0.4068,
+    "hallucination": 0.5829,
+    "stated_recall": 0.3041,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.326,
+    "precision": 0.4944,
+    "hallucination": 0.4888,
+    "stated_recall": 0.3578,
+    "normalised_recall": null,
+    "inferred_recall": 0.2559
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.1767,
+    "precision": 0.2709,
+    "hallucination": 0.4423,
+    "stated_recall": 0.4693,
+    "normalised_recall": 0.1357,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.947,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.947,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.4559,
+    "precision": 0.8158,
+    "hallucination": 0.3765,
+    "stated_recall": 0.4503,
+    "normalised_recall": null,
+    "inferred_recall": 0.459
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.4421,
+    "precision": 0.9983,
+    "hallucination": null,
+    "stated_recall": 0.4421,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": 0.0,
+    "hallucination": 0.4516,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.2567,
+    "precision": 0.5759,
+    "hallucination": 0.4202,
+    "stated_recall": 0.3417,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.6585,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.6585,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.2585,
+    "precision": 0.6426,
+    "hallucination": 0.4495,
+    "stated_recall": 0.4155,
+    "normalised_recall": 0.2715,
+    "inferred_recall": 0.0
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.2742,
+    "precision": 0.4126,
+    "hallucination": 0.64,
+    "stated_recall": 0.3484,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 1.118,
+  "latency_mean_s": 1.132,
+  "latency_p95_s": 1.436,
+  "usd_per_1k_docs": 0.2515,
+  "not_run": 0
+ },
+ {
+  "model": "gliner-relex-large",
+  "mode": "\u2013",
+  "lane": "Local model",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.0167,
+  "stated_recall": 0.4405,
+  "stated_precision": 0.8231,
+  "normalised_recall": 0.1262,
+  "normalised_precision": 0.275,
+  "inferred_recall": 0.0514,
+  "inferred_precision": 0.1506,
+  "inferred_answered_rate": 0.3414,
+  "hallucination_rate": 0.2135,
+  "decoy_taken_rate": 0.1326,
+  "spurious_values_per_doc": 2.8133,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.8549,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.7625,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0014,
+   "currency": 0.0,
+   "implication": 0.2492,
+   "multi_hop": 0.1667,
+   "multi_hop_2": 0.1016
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.233,
+   "passive": 0.4407,
+   "range": 0.4375,
+   "relocation": 0.174,
+   "scaled_number": 0.0,
+   "succession": 0.1852
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.1335,
+    "precision": 0.2038,
+    "hallucination": 0.2041,
+    "stated_recall": 0.3476,
+    "normalised_recall": 0.0845,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.2229,
+    "precision": 0.4617,
+    "hallucination": 0.117,
+    "stated_recall": 0.341,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.2569,
+    "precision": 0.5335,
+    "hallucination": 0.2235,
+    "stated_recall": 0.2569,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.2386,
+    "precision": 0.6159,
+    "hallucination": 0.1943,
+    "stated_recall": 0.2862,
+    "normalised_recall": null,
+    "inferred_recall": 0.1339
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.1044,
+    "precision": 0.176,
+    "hallucination": 0.244,
+    "stated_recall": 0.2563,
+    "normalised_recall": 0.1214,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.9808,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.9808,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.4034,
+    "precision": 0.7934,
+    "hallucination": 0.2627,
+    "stated_recall": 0.6784,
+    "normalised_recall": null,
+    "inferred_recall": 0.2492
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.3239,
+    "precision": 0.9977,
+    "hallucination": null,
+    "stated_recall": 0.3239,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": 0.0,
+    "hallucination": 0.3763,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.1035,
+    "precision": 0.7429,
+    "hallucination": 0.0912,
+    "stated_recall": 0.1377,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.6073,
+    "precision": 0.996,
+    "hallucination": null,
+    "stated_recall": 0.6073,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.1704,
+    "precision": 0.7218,
+    "hallucination": 0.2202,
+    "stated_recall": 0.2367,
+    "normalised_recall": 0.207,
+    "inferred_recall": 0.0036
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.4226,
+    "precision": 0.7798,
+    "hallucination": 0.41,
+    "stated_recall": 0.5369,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 0.52,
+  "latency_mean_s": 0.524,
+  "latency_p95_s": 0.666,
+  "usd_per_1k_docs": 0.1165,
+  "not_run": 0
+ },
+ {
+  "model": "gliner2.5-base",
+  "mode": "\u2013",
+  "lane": "Local model",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.99,
+  "stated_recall": 0.2084,
+  "stated_precision": 0.9287,
+  "normalised_recall": 0.0393,
+  "normalised_precision": 0.4324,
+  "inferred_recall": 0.0333,
+  "inferred_precision": 0.3025,
+  "inferred_answered_rate": 0.1102,
+  "hallucination_rate": 0.0746,
+  "decoy_taken_rate": 0.0101,
+  "spurious_values_per_doc": 0.69,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.8769,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.9074,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0541,
+   "currency": 0.0,
+   "implication": 0.1049,
+   "multi_hop": 0.0079,
+   "multi_hop_2": 0.0078
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.0453,
+   "passive": 0.0593,
+   "range": 1.0,
+   "relocation": 0.0088,
+   "scaled_number": 0.0,
+   "succession": 0.0529
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.007,
+    "precision": 0.5,
+    "hallucination": 0.0051,
+    "stated_recall": 0.016,
+    "normalised_recall": 0.0054,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.0473,
+    "precision": 0.6721,
+    "hallucination": 0.0229,
+    "stated_recall": 0.0724,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.0184,
+    "precision": 0.3404,
+    "hallucination": 0.0207,
+    "stated_recall": 0.0184,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.0098,
+    "precision": 0.4706,
+    "hallucination": 0.002,
+    "stated_recall": 0.0107,
+    "normalised_recall": null,
+    "inferred_recall": 0.0079
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.1139,
+    "precision": 0.4344,
+    "hallucination": 0.1721,
+    "stated_recall": 0.2094,
+    "normalised_recall": 0.0857,
+    "inferred_recall": 0.061
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.6467,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.6467,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.1113,
+    "precision": 0.4953,
+    "hallucination": 0.1864,
+    "stated_recall": 0.1228,
+    "normalised_recall": null,
+    "inferred_recall": 0.1049
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.1372,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.1372,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": null,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.0119,
+    "precision": 0.4615,
+    "hallucination": 0.0261,
+    "stated_recall": 0.0159,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.6098,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.6098,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.0623,
+    "precision": 0.4747,
+    "hallucination": 0.2018,
+    "stated_recall": 0.07,
+    "normalised_recall": 0.0664,
+    "inferred_recall": 0.0433
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.0452,
+    "precision": 0.9333,
+    "hallucination": 0.0,
+    "stated_recall": 0.0574,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 0.245,
+  "latency_mean_s": 0.247,
+  "latency_p95_s": 0.302,
+  "usd_per_1k_docs": 0.0549,
+  "not_run": 0
+ },
+ {
+  "model": "gliner2.5-base-anchored",
+  "mode": "\u2013",
+  "lane": "Local model",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 0.99,
+  "stated_recall": 0.2184,
+  "stated_precision": 0.9163,
+  "normalised_recall": 0.041,
+  "normalised_precision": 0.6494,
+  "inferred_recall": 0.0394,
+  "inferred_precision": 0.2815,
+  "inferred_answered_rate": 0.1399,
+  "hallucination_rate": 0.1126,
+  "decoy_taken_rate": 0.0127,
+  "spurious_values_per_doc": 2.69,
+  "overclaim_rate": 1.0,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.8536,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 0.8614,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0967,
+   "currency": 0.0,
+   "implication": 0.0426,
+   "multi_hop": 0.0238,
+   "multi_hop_2": 0.0078
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 0.0421,
+   "passive": 0.0169,
+   "range": 1.0,
+   "relocation": 0.0059,
+   "scaled_number": 0.0,
+   "succession": 0.0423
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.0042,
+    "precision": 0.375,
+    "hallucination": 0.0069,
+    "stated_recall": 0.0107,
+    "normalised_recall": 0.0027,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.0566,
+    "precision": 0.4623,
+    "hallucination": 0.0917,
+    "stated_recall": 0.0866,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.0484,
+    "precision": 0.3387,
+    "hallucination": 0.0899,
+    "stated_recall": 0.0484,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.0221,
+    "precision": 0.6,
+    "hallucination": 0.0164,
+    "stated_recall": 0.025,
+    "normalised_recall": null,
+    "inferred_recall": 0.0157
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.1673,
+    "precision": 0.5109,
+    "hallucination": 0.3399,
+    "stated_recall": 0.1336,
+    "normalised_recall": 0.2857,
+    "inferred_recall": 0.1502
+   },
+   "name": {
+    "n": 1302,
+    "recall": 0.7819,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.7819,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.084,
+    "precision": 0.4396,
+    "hallucination": 0.2131,
+    "stated_recall": 0.1579,
+    "normalised_recall": null,
+    "inferred_recall": 0.0426
+   },
+   "person": {
+    "n": 1312,
+    "recall": 0.1006,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.1006,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.0,
+    "precision": null,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 0.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.008,
+    "precision": 0.381,
+    "hallucination": 0.0098,
+    "stated_recall": 0.0106,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 0.4268,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 0.4268,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.0399,
+    "precision": 0.6234,
+    "hallucination": 0.055,
+    "stated_recall": 0.0845,
+    "normalised_recall": 0.0176,
+    "inferred_recall": 0.0144
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.0129,
+    "precision": 0.8,
+    "hallucination": 0.0,
+    "stated_recall": 0.0164,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 0.295,
+  "latency_mean_s": 0.318,
+  "latency_p95_s": 0.448,
+  "usd_per_1k_docs": 0.0707,
+  "not_run": 0
+ },
+ {
+  "model": "gullible",
+  "mode": "\u2013",
+  "lane": "Baseline",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 0.9084,
+  "stated_precision": 0.9084,
+  "normalised_recall": 1.0,
+  "normalised_precision": 1.0,
+  "inferred_recall": 0.9847,
+  "inferred_precision": 0.9847,
+  "inferred_answered_rate": 1.0,
+  "hallucination_rate": 0.1199,
+  "decoy_taken_rate": 1.0,
+  "spurious_values_per_doc": 2.48,
+  "overclaim_rate": 0.1882,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 0.9968,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 1.0,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 1.0,
+   "arithmetic_multi": 1.0,
+   "classification": 1.0,
+   "currency": 0.0,
+   "implication": 1.0,
+   "multi_hop": 1.0,
+   "multi_hop_2": 1.0
+  },
+  "by_challenge": {
+   "cash_plus_stock": 1.0,
+   "correction": 0.0,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 0.0029,
+   "scaled_number": 1.0,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.9013,
+    "precision": 0.9013,
+    "hallucination": 0.0686,
+    "stated_recall": 0.6203,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.7252,
+    "precision": 0.7252,
+    "hallucination": 0.1353,
+    "stated_recall": 0.5795,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 0.6106,
+    "precision": 0.6106,
+    "hallucination": 0.182,
+    "stated_recall": 0.6106,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.1779,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "industry": {
+    "n": 843,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.8959,
+    "precision": 0.8959,
+    "hallucination": 0.4946,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.7155
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.4853,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 1.0
+   },
+   "year": {
+    "n": 310,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 1.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 0.0,
+  "latency_mean_s": 0.0,
+  "latency_p95_s": 0.0,
+  "not_run": 0
+ },
+ {
+  "model": "span_only",
+  "mode": "\u2013",
+  "lane": "Baseline",
+  "leak": null,
+  "docs": 300,
+  "schema_valid_rate": 1.0,
+  "stated_recall": 1.0,
+  "stated_precision": 1.0,
+  "normalised_recall": 1.0,
+  "normalised_precision": 1.0,
+  "inferred_recall": 0.0,
+  "inferred_precision": null,
+  "inferred_answered_rate": 0.0,
+  "hallucination_rate": 0.0,
+  "decoy_taken_rate": 0.0005,
+  "spurious_values_per_doc": 0.0,
+  "overclaim_rate": null,
+  "underclaim_rate": 0.0,
+  "provenance_accuracy": 1.0,
+  "evidence_verbatim_rate": 1.0,
+  "evidence_hit_rate": 1.0,
+  "memory_leak_rate": null,
+  "inferred_recall_by_type": {
+   "arithmetic": 0.0,
+   "arithmetic_multi": 0.0,
+   "classification": 0.0,
+   "currency": 0.0,
+   "implication": 0.0,
+   "multi_hop": 0.0,
+   "multi_hop_2": 0.0
+  },
+  "by_challenge": {
+   "cash_plus_stock": 0.0,
+   "correction": 1.0,
+   "passive": 1.0,
+   "range": 1.0,
+   "relocation": 1.0,
+   "scaled_number": 1.0,
+   "succession": 1.0
+  },
+  "by_field": {
+   "employee_count": {
+    "n": 719,
+    "recall": 0.7705,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.0
+   },
+   "founded_year": {
+    "n": 866,
+    "recall": 0.6536,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "headquarters.city": {
+    "n": 868,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "headquarters.country": {
+    "n": 813,
+    "recall": 0.6876,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "industry": {
+    "n": 843,
+    "recall": 0.4947,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.0
+   },
+   "name": {
+    "n": 1302,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "parent": {
+    "n": 476,
+    "recall": 0.3592,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "person": {
+    "n": 1312,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "price_usd": {
+    "n": 317,
+    "recall": 0.6341,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": null,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.0
+   },
+   "start_year": {
+    "n": 1005,
+    "recall": 0.7512,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   },
+   "target": {
+    "n": 410,
+    "recall": 1.0,
+    "precision": 1.0,
+    "hallucination": null,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": null
+   },
+   "title": {
+    "n": 1203,
+    "recall": 0.7697,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": 1.0,
+    "inferred_recall": 0.0
+   },
+   "year": {
+    "n": 310,
+    "recall": 0.7871,
+    "precision": 1.0,
+    "hallucination": 0.0,
+    "stated_recall": 1.0,
+    "normalised_recall": null,
+    "inferred_recall": 0.0
+   }
+  },
+  "calls_per_doc": 1.0,
+  "input_tokens_per_doc": 0.0,
+  "output_tokens_per_doc": 0.0,
+  "errors": 0,
+  "latency_p50_s": 0.0,
+  "latency_mean_s": 0.0,
+  "latency_p95_s": 0.0,
+  "not_run": 0
+ }
+]
